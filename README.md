@@ -92,6 +92,17 @@ Chaque dossier de pattern contient **4 fichiers** (`*_theorie.md` avec cas limit
 
 ---
 
+### 📓 Cours guidés interactifs (`cours_guides_interactifs/`)
+
+En complément des modules Markdown, ce parcours propose des notebooks Jupyter à compléter et à exécuter.
+
+- [Guide des notebooks](./cours_guides_interactifs/README.md) : inventaire et ordre conseillé.
+- [Méthode universelle](./cours_guides_interactifs/00_methode_universelle.ipynb) : démarche à appliquer avant de choisir un pattern.
+- Chaque pattern dispose d’un `cours_guide.ipynb` et d’un `exercices.ipynb`. Certains incluent aussi `notions_fondamentales.ipynb`.
+- Parcours conseillé : méthode universelle → notions, si disponibles → cours guidé → exercices.
+
+---
+
 ## 🚀 Workflow d'entraînement
 
 1. **Planifier :** Suivre le calendrier jour par jour de `LEARNING_PATH.md` (Semaines 1 à 4).
