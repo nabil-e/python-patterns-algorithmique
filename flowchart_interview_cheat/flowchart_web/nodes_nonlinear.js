@@ -5,7 +5,7 @@ export const nonLinearNodes = [
     desc: "Commencez par vérifier si les données forment un arbre, un graphe (sommets/arêtes) ou une matrice 2D connectée.",
     clues: ["Mots-clés : root, binary tree, BST, grid, islands, prerequisites", "Relations parent/enfant ou voisins 4-directions"],
     examples: ["Number of Islands (LC 200)", "Binary Tree Level Order (LC 102)"],
-    sheet: "./sheet%20cheat/13_Graphs.md"
+    sheet: "../../sheet%20cheat/13_Graphs.pdf"
   },
   {
     id: "Q_TREE", type: "question", x: 2350, y: 150, w: 220, h: 50,
@@ -13,7 +13,7 @@ export const nonLinearNodes = [
     desc: "Un arbre est un graphe acyclique connexe avec une racine (root) et des pointeurs left / right.",
     clues: ["Signature avec TreeNode", "Propriété BST : gauche < nœud < droite"],
     examples: ["Invert Binary Tree (LC 226)", "Validate BST (LC 98)"],
-    sheet: "./sheet%20cheat/11_Trees.md"
+    sheet: "../../sheet%20cheat/11_Trees.pdf"
   },
   {
     id: "Q_TREE_LVL", type: "question", x: 2050, y: 280, w: 220, h: 50,
@@ -21,7 +21,7 @@ export const nonLinearNodes = [
     desc: "Devez-vous traiter les nœuds étage par étage (largeur) ou explorer jusqu'aux feuilles (profondeur) ?",
     clues: ["Level order, vue de droite, largeur max -> BFS", "Profondeur, diamètre, ancêtre commun -> DFS"],
     examples: ["Level Order Traversal (LC 102)", "Maximum Depth (LC 104)"],
-    sheet: "./sheet%20cheat/11_Trees.md"
+    sheet: "../../sheet%20cheat/11_Trees.pdf"
   },
   {
     id: "P_TREE_BFS", type: "pattern", x: 1920, y: 420, w: 200, h: 50,
@@ -29,7 +29,7 @@ export const nonLinearNodes = [
     desc: "Utilise une file FIFO (collections.deque) en capturant len(q) au début de chaque niveau.",
     clues: ["Mots-clés : level by level, right side view, zigzag"],
     examples: ["Binary Tree Level Order Traversal (LC 102)", "Right Side View (LC 199)"],
-    sheet: "./sheet%20cheat/11_Trees.md",
+    sheet: "../../sheet%20cheat/11_Trees.pdf",
     code: `from collections import deque
 
 def levelOrder(root):
@@ -51,7 +51,7 @@ def levelOrder(root):
     desc: "Exploration récursive : Pre-Order, In-Order (trié sur BST) ou Post-Order (remonter les hauteurs).",
     clues: ["Hauteur, diamètre, chemin racine-feuille, validation BST"],
     examples: ["Diameter of Binary Tree (LC 543)", "Lowest Common Ancestor (LC 236)"],
-    sheet: "./sheet%20cheat/11_Trees.md",
+    sheet: "../../sheet%20cheat/11_Trees.pdf",
     code: `def maxDepth(root) -> int:
     if not root:
         return 0
@@ -63,7 +63,7 @@ def levelOrder(root):
     desc: "Existe-t-il un ordre de tâches imposé (A avant B) ou une détection de cycle orienté ?",
     clues: ["Mots-clés : prerequisites, course schedule, build order"],
     examples: ["Course Schedule (LC 207)", "Course Schedule II (LC 210)"],
-    sheet: "./sheet%20cheat/13_Graphs.md"
+    sheet: "../../sheet%20cheat/13_Graphs.pdf"
   },
   {
     id: "P_TOPO", type: "pattern", x: 2450, y: 420, w: 210, h: 50,
@@ -71,7 +71,7 @@ def levelOrder(root):
     desc: "Calcule le degré entrant (indegree) et traite les nœuds à 0 via une file deque.",
     clues: ["Graphe orienté acyclique (DAG)", "Si len(order) < n -> cycle détecté"],
     examples: ["Course Schedule (LC 207)", "Alien Dictionary (LC 269)"],
-    sheet: "./sheet%20cheat/13_Graphs.md",
+    sheet: "../../sheet%20cheat/13_Graphs.pdf",
     code: `from collections import deque
 
 def topoSort(n, edges):
@@ -94,7 +94,7 @@ def topoSort(n, edges):
     desc: "Cherchez-vous le nombre minimum d'étapes ou le coût minimal entre un départ et une arrivée ?",
     clues: ["Shortest path, minimum steps, nearest exit"],
     examples: ["Rotting Oranges (LC 994)", "Network Delay Time (LC 743)"],
-    sheet: "./sheet%20cheat/13_Graphs.md"
+    sheet: "../../sheet%20cheat/13_Graphs.pdf"
   },
   {
     id: "Q_WEIGHT", type: "question", x: 2560, y: 560, w: 220, h: 50,
@@ -102,7 +102,7 @@ def topoSort(n, edges):
     desc: "Les arêtes ont-elles des coûts/temps différents (Dijkstra) ou un poids uniforme de 1 (BFS) ?",
     clues: ["Poids égaux / grille -> BFS", "Coûts variables > 0 -> Dijkstra"],
     examples: ["Network Delay Time (LC 743)", "Shortest Path in Binary Matrix (LC 1091)"],
-    sheet: "./sheet%20cheat/13_Graphs.md"
+    sheet: "../../sheet%20cheat/13_Graphs.pdf"
   },
   {
     id: "P_DIJKSTRA", type: "pattern", x: 2420, y: 700, w: 210, h: 50,
@@ -110,7 +110,7 @@ def topoSort(n, edges):
     desc: "Explore toujours le sommet de coût cumulé minimal via heapq (poids positifs).",
     clues: ["Graphe pondéré (poids > 0), temps/coût minimum"],
     examples: ["Network Delay Time (LC 743)", "Cheapest Flights Within K Stops (LC 787)"],
-    sheet: "./sheet%20cheat/09_Heap.md",
+    sheet: "../../sheet%20cheat/09_Heap.pdf",
     code: `import heapq
 
 def dijkstra(n, adj, start):
@@ -132,7 +132,7 @@ def dijkstra(n, adj, start):
     desc: "Garantit le plus court chemin en nombre de pas. Marquez visited dès l'ajout dans la file.",
     clues: ["Grille 2D non pondérée, propagation multi-sources"],
     examples: ["Rotting Oranges (LC 994)", "01 Matrix (LC 542)"],
-    sheet: "./sheet%20cheat/13_Graphs.md",
+    sheet: "../../sheet%20cheat/13_Graphs.pdf",
     code: `from collections import deque
 
 def bfsGrid(grid, r0, c0):
@@ -153,7 +153,7 @@ def bfsGrid(grid, r0, c0):
     desc: "Devez-vous fusionner des ensembles dynamiquement ou parcourir des composantes statiques ?",
     clues: ["Connecter des nœuds au fil de l'eau -> Union-Find", "Grille statique -> DFS"],
     examples: ["Redundant Connection (LC 684)", "Number of Islands (LC 200)"],
-    sheet: "./sheet%20cheat/13_Graphs.md"
+    sheet: "../../sheet%20cheat/13_Graphs.pdf"
   },
   {
     id: "P_UF", type: "pattern", x: 2910, y: 700, w: 200, h: 50,
@@ -161,7 +161,7 @@ def bfsGrid(grid, r0, c0):
     desc: "Maintient des composantes connexes dynamiques en O(α(n)) avec compression de chemin.",
     clues: ["Fusionner des groupes, détecter un cycle non orienté"],
     examples: ["Redundant Connection (LC 684)", "Number of Provinces (LC 547)"],
-    sheet: "./sheet%20cheat/13_Graphs.md",
+    sheet: "../../sheet%20cheat/13_Graphs.pdf",
     code: `class DSU:
     def __init__(self, n: int):
         self.parent = list(range(n))
@@ -181,7 +181,7 @@ def bfsGrid(grid, r0, c0):
     desc: "Explore récursivement toutes les cellules connectées d'une composante.",
     clues: ["Compter les îles, aire maximale, flood fill"],
     examples: ["Number of Islands (LC 200)", "Max Area of Island (LC 695)"],
-    sheet: "./sheet%20cheat/13_Graphs.md",
+    sheet: "../../sheet%20cheat/13_Graphs.pdf",
     code: `def numIslands(grid) -> int:
     R, C = len(grid), len(grid[0])
     def dfs(r, c):
