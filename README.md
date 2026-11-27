@@ -1,6 +1,10 @@
 # 🧠 Patterns Algorithmiques & Préparation LeetCode (Python)
 
-> 🌐 **Application Web Interactive :** [Ouvrir l'Arbre de Décision LeetCode (GitHub Pages)](https://nabil-e.github.io/python-patterns-algorithmique/)
+<p align="center">
+  <a href="https://nabil-e.github.io/python-patterns-algorithmique/">
+    <img src="flowchart_interview_cheat/flowchart_web/flowchart_button.svg" alt="Essayer le Flowchart Interactif" />
+  </a>
+</p>
 
 Ce dépôt rassemble un programme complet pour maîtriser les **14 patterns algorithmiques essentiels** en Python pur (sans bibliothèque externe). Il réunit des cours théoriques, des **notebooks Jupyter interactifs**, des squelettes typés, des fiches mémo (`.md` et `.pdf`), un flowchart web cliquable, un carnet de suivi sur 126 problèmes et 177 flashcards (Anki + terminal).
 
