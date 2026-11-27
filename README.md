@@ -34,11 +34,11 @@ Parcours progressif sous forme de **notebooks Jupyter (`.ipynb`)** à exécuter 
 - **Exercices pratiques (`exercices.ipynb`)** : Mise en application immédiate avec jeux de tests intégrés pour valider vos fonctions.
 - **Ordre recommandé :** *Méthode universelle $\rightarrow$ Notions fondamentales (si disponibles) $\rightarrow$ Cours guidé $\rightarrow$ Exercices*.
 
-### 3. Flowchart Interactif & Guides d'Entretien ([`Flowchart & interview cheat/`](./Flowchart%20%26%20interview%20cheat/))
-- 🧭 **Flowchart Web Interactif** : [Version en ligne](https://nabil-e.github.io/python-patterns-algorithmique/) • [Code source (`flowchart.html`)](./Flowchart%20%26%20interview%20cheat/flowchart.html) — Arbre de décision cliquable avec *Strong clues*, exemples LeetCode et templates Python copiables.
-- 🔀 **Organigramme AlgoMonster (FR)** : [Markdown cliquable](./Flowchart%20%26%20interview%20cheat/AlgoMonster_Flowchart_FR.md) • [PDF A4 Paysage](./Flowchart%20%26%20interview%20cheat/AlgoMonster_Flowchart_FR.pdf)
-- 📝 **Coding Interview Cheat Sheet (FR)** : [Markdown](./Flowchart%20%26%20interview%20cheat/CodingInterviewCheatSheet_FR.md) • [PDF 2 pages](./Flowchart%20%26%20interview%20cheat/CodingInterviewCheatSheet_FR.pdf) — Synthèse des algorithmes, astuces Python natives et stratégie de révision à J+3.
-- ⏱️ **Guide des Contraintes ($N$)** : [Format A4](./Flowchart%20%26%20interview%20cheat/Guide_Contraintes_N_A4.pdf) • [Format A5](./Flowchart%20%26%20interview%20cheat/Guide_Contraintes_N_A5.pdf) — Correspondance taille d'entrée $N \rightarrow$ complexité Big-O maximale.
+### 3. Flowchart Interactif & Guides d'Entretien ([`Flowchart & interview cheat/`](./flowchart_interview_cheat/))
+- 🧭 **Flowchart Web Interactif** : [Version en ligne](https://nabil-e.github.io/python-patterns-algorithmique/) • [Code source (`flowchart.html`)](./flowchart_interview_cheat/flowchart.html) — Arbre de décision cliquable avec *Strong clues*, exemples LeetCode et templates Python copiables.
+- 🔀 **Organigramme AlgoMonster (FR)** : [Markdown cliquable](./flowchart_interview_cheat/AlgoMonster_Flowchart_FR.md) • [PDF A4 Paysage](./flowchart_interview_cheat/AlgoMonster_Flowchart_FR.pdf)
+- 📝 **Coding Interview Cheat Sheet (FR)** : [Markdown](./flowchart_interview_cheat/CodingInterviewCheatSheet_FR.md) • [PDF 2 pages](./flowchart_interview_cheat/CodingInterviewCheatSheet_FR.pdf) — Synthèse des algorithmes, astuces Python natives et stratégie de révision à J+3.
+- ⏱️ **Guide des Contraintes ($N$)** : [Format A4](./flowchart_interview_cheat/Guide_Contraintes_N_A4.pdf) • [Format A5](./flowchart_interview_cheat/Guide_Contraintes_N_A5.pdf) — Correspondance taille d'entrée $N \rightarrow$ complexité Big-O maximale.
 ---
 
 ### 4. Cheat Sheets & Arbre de Décision ([`sheet cheat/`](./sheet%20cheat/))
