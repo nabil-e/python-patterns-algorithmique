@@ -7,6 +7,10 @@ const viewport = document.getElementById("viewport");
 const nodesLayer = document.getElementById("nodes-layer");
 const svgLines = document.getElementById("svg-lines");
 const container = document.getElementById("canvas-container");
+const revealedNodeIds = new Set([
+  "Q1",
+  ...edges.filter(edge => edge.from === "Q1").map(edge => edge.to)
+]);
 
 svgLines.setAttribute("width", "3400");
 svgLines.setAttribute("height", "1150");
@@ -19,7 +23,7 @@ function render() {
   nodesLayer.innerHTML = "";
   let pathsHtml = "";
 
-  edges.forEach(e => {
+  edges.filter(e => revealedNodeIds.has(e.from) && revealedNodeIds.has(e.to)).forEach(e => {
     const a = nodes.find(n => n.id === e.from);
     const b = nodes.find(n => n.id === e.to);
     if (!a || !b) return;
@@ -39,7 +43,7 @@ function render() {
 
   svgLines.innerHTML = pathsHtml;
 
-  nodes.forEach(n => {
+  nodes.filter(n => revealedNodeIds.has(n.id)).forEach(n => {
     const div = document.createElement("div");
     div.className = `node-box ${n.type}`;
     div.dataset.id = n.id;
@@ -48,7 +52,12 @@ function render() {
     div.style.width = `${n.w}px`;
     div.style.height = `${n.h}px`;
     div.textContent = n.title;
-    div.onclick = ev => { ev.stopPropagation(); selectNode(n); };
+    div.onclick = ev => {
+      ev.stopPropagation();
+      edges.filter(edge => edge.from === n.id).forEach(edge => revealedNodeIds.add(edge.to));
+      render();
+      selectNode(n);
+    };
     nodesLayer.appendChild(div);
   });
 

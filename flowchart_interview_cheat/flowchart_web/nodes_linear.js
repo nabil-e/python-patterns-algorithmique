@@ -152,7 +152,7 @@ export const linearNodes = [
     sheet: "../../sheet%20cheat/07_Greedy.pdf"
   },
   {
-    id: "P_INT", type: "pattern", x: 460, y: 850, w: 200, h: 50,
+    id: "P_INT", type: "pattern", x: 760, y: 850, w: 200, h: 50,
     title: "08. Sorting Intervals",
     desc: "Tri par heure de début ou de fin pour fusionner ou compter les chevauchements.",
     clues: ["Overlapping intervals, merge, meeting rooms"],
@@ -167,7 +167,7 @@ export const linearNodes = [
     return res`
   },
   {
-    id: "P_GREEDY", type: "pattern", x: 690, y: 850, w: 190, h: 50,
+    id: "P_GREEDY", type: "pattern", x: 990, y: 850, w: 190, h: 50,
     title: "07. Greedy (Glouton)",
     desc: "Prend la décision localement optimale à chaque étape en O(n) ou O(n log n).",
     clues: ["Minimum jumps, can reach end, assign cookies"],
@@ -181,7 +181,7 @@ export const linearNodes = [
     return True`
   },
   {
-    id: "P_DP", type: "pattern", x: 910, y: 850, w: 210, h: 50,
+    id: "P_DP", type: "pattern", x: 1210, y: 850, w: 210, h: 50,
     title: "14. Dynamic Programming",
     desc: "Mémorisation Top-Down (@cache) ou tabulation Bottom-Up quand les sous-problèmes se chevauchent.",
     clues: ["Number of ways, min/max cost, longest subsequence"],
